@@ -1,4 +1,4 @@
-# SIT315 Module 1 — Automatic Irrigation System
+# Automatic Irrigation System
 
 ## Project Summary
 
